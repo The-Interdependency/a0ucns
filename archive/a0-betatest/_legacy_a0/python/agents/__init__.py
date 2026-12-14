@@ -1,5 +1,0 @@
-# 2:0 0:0 0:1
-from .zfae import ZFAE_AGENT_DEF, compose_name
-
-__all__ = ["ZFAE_AGENT_DEF", "compose_name"]
-# 2:0 0:0 0:1
